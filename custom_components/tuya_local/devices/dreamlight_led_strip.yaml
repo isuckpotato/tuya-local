@@ -21,6 +21,8 @@ products:
   - id: pkljecmr24wfp2wf
     manufacturer: LSC Smart Connect
     model: RGBCCTIC 20M LED strip
+  - id: fqujuzfuw51zygsa
+    model: Smart RGBIC Ceiling Light(40)
 entities:
   - entity: light
     dps:
@@ -113,6 +115,7 @@ entities:
       - id: 53
         type: integer
         name: value
+        optional: true
         range:
           min: 1
           max: 1000
@@ -246,6 +249,16 @@ entities:
     hidden: true
     dps:
       - id: 52
+        type: base64
+        name: value
+        optional: true
+  - entity: text
+    name: Paint data
+    icon: "mdi:palette"
+    category: config
+    hidden: true
+    dps:
+      - id: 61
         type: base64
         name: value
         optional: true
